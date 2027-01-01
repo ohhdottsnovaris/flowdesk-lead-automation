@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlowDesk — Lead Automation by Ohhdotts Novaris</title>
+<meta name="description" content="Working lead-intake automation: every enquiry scored, routed and tracked the second it arrives.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="mark" aria-hidden="true"></span><div><strong>FlowDesk</strong><small>Lead automation · Ohhdotts Novaris</small></div></div>
+  <div class="actions">
+    <button id="exportBtn" class="btn ghost" type="button">Export CSV</button>
+    <a class="btn primary" href="https://wa.me/2347055336723?text=Hi%20Miracle%2C%20I%20saw%20FlowDesk%20on%20GitHub%20and%20want%20lead%20automation%20for%20my%20business." target="_blank" rel="noopener">Get this for my business</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Every enquiry scored, routed and followed up — automatically.</h1>
+    <p>Small teams lose deals in the gap between “message received” and “someone replied”. FlowDesk closes that gap: a new lead is scored from budget, urgency, team size and channel, routed to the right queue, and placed on the pipeline board instantly. Try it — add a lead and watch it land.</p>
+  </section>
+
+  <section class="stats" id="stats" aria-label="Pipeline statistics"></section>
+
+  <section class="layout">
+    <form id="leadForm" class="card" autocomplete="off">
+      <h2>New lead intake</h2>
+      <label>Full name<input name="name" required placeholder="e.g. Amara Chen"></label>
+      <label>Company<input name="company" required placeholder="e.g. Northwind Clinics"></label>
+      <label>Service needed
+        <select name="service">
+          <option>AI automation</option><option>Website design</option><option>Software / SaaS</option>
+          <option>App development</option><option>Animation</option><option>Video editing</option>
+          <option>Graphic design</option><option>AI video</option>
+        </select>
+      </label>
+      <div class="row">
+        <label>Budget (USD)<input name="budget" type="number" min="0" step="50" required placeholder="2500"></label>
+        <label>Timeline
+          <select name="urgency"><option>This week</option><option>This month</option><option>This quarter</option><option>Just researching</option></select>
+        </label>
+      </div>
+      <div class="row">
+        <label>Team size
+          <select name="companySize"><option>Solo</option><option>2–10</option><option>11–50</option><option>51+</option></select>
+        </label>
+        <label>Channel
+          <select name="channel"><option>Website form</option><option>WhatsApp</option><option>Referral</option><option>Social DM</option><option>Cold outreach</option></select>
+        </label>
+      </div>
+      <button class="btn primary wide" type="submit">Score &amp; route lead</button>
+      <p class="hint" id="formHint">Scoring rules live in <code>scoring.js</code> and are covered by unit tests.</p>
+    </form>
+
+    <section class="card board-wrap">
+      <div class="board-head">
+        <h2>Live pipeline</h2>
+        <input id="search" type="search" placeholder="Search name, company, service…" aria-label="Search leads">
+      </div>
+      <div id="board" class="board"></div>
+    </section>
+  </section>
+
+  <footer>
+    <p>Built by <strong>Ohhdotts Novaris</strong> — software engineering, AI automation, web design, animation, app &amp; SaaS development, video editing, graphic design and AI video, for clients worldwide.</p>
+    <nav>
+      <a href="https://www.behance.net/ohhdottsnovaris" target="_blank" rel="noopener">Behance</a>
+      <a href="https://ohhdottsnovaris.myportfolio.com" target="_blank" rel="noopener">Adobe Portfolio</a>
+      <a href="https://www.linkedin.com/in/iyanu-matthew-ohhdotts" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://wa.me/2347055336723" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

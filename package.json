@@ -1,0 +1,1 @@
+{"author":"Ohhdotts Novaris","description":"Working lead-intake automation demo: instant scoring, routing and a live pipeline board. Built by Ohhdotts Novaris.","license":"MIT","name":"flowdesk-lead-automation","scripts":{"start":"npx --yes serve . -l 4173","test":"node --test"},"type":"module","version":"1.0.0"}
